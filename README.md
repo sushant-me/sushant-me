@@ -79,6 +79,7 @@ Six tools on one page, with install lines and Action snippets: [sushant-me.githu
   - [Structured output made my safety evaluator less safe](https://sushantpoudel2028.com.np/writing/structured-output-made-it-less-safe)
   - [The check that could not see what it was checking](https://sushantpoudel2028.com.np/writing/the-check-that-could-not-see-what-it-was-checking)
   - [A number nothing recomputes](https://sushantpoudel2028.com.np/writing/a-number-nothing-recomputes)
+  - [Five red checks, and what each of them meant](https://sushantpoudel2028.com.np/writing/five-red-checks-and-what-each-of-them-meant)
   - [Two defects my tests could not see, found by a bot](https://sushantpoudel2028.com.np/writing/two-defects-my-tests-could-not-see)
   - [Two hundred and twenty-three alerts, and the ones I would not close](https://sushantpoudel2028.com.np/writing/two-hundred-and-twenty-three-alerts)
 
