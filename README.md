@@ -64,6 +64,8 @@ Background: Computer Engineering student at Nepal Engineering College, Bhaktapur
 - **[meshdoc](https://github.com/sushant-me/meshdoc)** · Rust · offline-first, end-to-end-encrypted collaboration for teams without reliable connectivity.
 - **[reputation](https://github.com/sushant-me/reputation)** · Python · every claim I make about my own work, its public source, and the weekly check that turns red when one stops being true.
 
+Four of these — `agentbound`, `mcpaudit`, `mcp-nameguard` and `tool-boundary-corpus` — are also composite GitHub Actions, so the same check runs where the decision is made.
+
 Six tools on one page, with install lines and Action snippets: [sushant-me.github.io/tooling](https://sushant-me.github.io/tooling/).
 
 ## Publications and writing
