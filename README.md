@@ -88,6 +88,7 @@ Six tools on one page, with install lines and Action snippets: [sushant-me.githu
   - [The hook that failed before bash started](https://sushantpoudel2028.com.np/writing/the-hook-that-failed-before-bash-started)
   - [The cursor that stayed hidden after Close](https://sushantpoudel2028.com.np/writing/the-cursor-that-stayed-hidden-after-close)
   - [Validated against one host, stored under another](https://sushantpoudel2028.com.np/writing/validated-against-one-host-stored-under-another)
+  - [Seven bugs in oras-go, and the boundaries they crossed](https://sushantpoudel2028.com.np/writing/seven-bugs-in-oras-go-and-the-boundaries-they-crossed)
   - [Two defects my tests could not see, found by a bot](https://sushantpoudel2028.com.np/writing/two-defects-my-tests-could-not-see)
   - [Two hundred and twenty-three alerts, and the ones I would not close](https://sushantpoudel2028.com.np/writing/two-hundred-and-twenty-three-alerts)
 
