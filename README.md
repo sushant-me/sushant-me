@@ -83,6 +83,7 @@ Six tools on one page, with install lines and Action snippets: [sushant-me.githu
   - [A number nothing recomputes](https://sushantpoudel2028.com.np/writing/a-number-nothing-recomputes)
   - [A review comment is a test](https://sushantpoudel2028.com.np/writing/a-review-comment-is-a-test)
   - [Five red checks, and what each of them meant](https://sushantpoudel2028.com.np/writing/five-red-checks-and-what-each-of-them-meant)
+  - [The hook that failed before bash started](https://sushantpoudel2028.com.np/writing/the-hook-that-failed-before-bash-started)
   - [Two defects my tests could not see, found by a bot](https://sushantpoudel2028.com.np/writing/two-defects-my-tests-could-not-see)
   - [Two hundred and twenty-three alerts, and the ones I would not close](https://sushantpoudel2028.com.np/writing/two-hundred-and-twenty-three-alerts)
 
