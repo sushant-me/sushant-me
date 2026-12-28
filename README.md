@@ -64,6 +64,7 @@ Background: Computer Engineering student at Nepal Engineering College, Bhaktapur
 - **[meshdoc](https://github.com/sushant-me/meshdoc)** · Rust · offline-first, end-to-end-encrypted collaboration for teams without reliable connectivity.
 - **[reputation](https://github.com/sushant-me/reputation)** · Python · every claim I make about my own work, its public source, and the weekly check that turns red when one stops being true.
 
+Current releases: agentbound [v0.1.16](https://github.com/sushant-me/agentbound/releases/tag/v0.1.16) · mcpaudit [v0.1.3](https://github.com/sushant-me/mcpaudit/releases/tag/v0.1.3) · mcp-nameguard [v0.4.9](https://github.com/sushant-me/mcp-nameguard/releases/tag/v0.4.9) · policygate [v0.1.1](https://github.com/sushant-me/policygate/releases/tag/v0.1.1) · tool-boundary-corpus [v0.1.2](https://github.com/sushant-me/tool-boundary-corpus/releases/tag/v0.1.2) · trajectorycheck [v0.1.2](https://github.com/sushant-me/trajectorycheck/releases/tag/v0.1.2).
 Four of these — `agentbound`, `mcpaudit`, `mcp-nameguard` and `tool-boundary-corpus` — are also composite GitHub Actions, so the same check runs where the decision is made.
 
 Six tools on one page, with install lines and Action snippets: [sushant-me.github.io/tooling](https://sushant-me.github.io/tooling/).
