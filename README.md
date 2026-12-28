@@ -26,7 +26,7 @@ Chosen because each one can be checked from the link next to it.
 
 4. **Four published security advisories** against my own tools — one high, three medium, each found, fixed and written up: [policygate](https://github.com/sushant-me/policygate/security/advisories/GHSA-qwvv-fcmm-r3j2) — a newline stepped around a `deny` glob, an authorisation bypass in the gate itself; [mcp-nameguard](https://github.com/sushant-me/mcp-nameguard/security/advisories/GHSA-wcqw-86xv-w95q) — an unbounded server reply let a hostile MCP server exhaust the scanner inspecting it; [agentbound](https://github.com/sushant-me/agentbound/security/advisories/GHSA-mffv-hhg5-mm33) — the masker blanked one-line strings and hid real findings; [mcpaudit](https://github.com/sushant-me/mcpaudit/security/advisories/GHSA-62f4-h552-54wc) — invisible-character ranges covered 16 of 256 variation selectors.
 
-5. **HackingHub — Elite, 21,785 XP, 61% of the platform conquered, 1 gold / 4 silver / 3 bronze medals**, #7 on the all-time global leaderboard. [Profile](https://app.hackinghub.io/p/nofear976) · [leaderboard API](https://api.hackinghub.io/leaderboard?type=previous)
+5. **HackingHub — Elite, 21,785 XP, 61% of the platform conquered, 1 gold / 4 silver / 3 bronze medals**, #10 on the all-time global leaderboard. [Profile](https://app.hackinghub.io/p/nofear976) · [leaderboard API](https://api.hackinghub.io/leaderboard?type=previous)
 
 6. **NullOrigin CTF 2026 — grand finalist, rank #2.** Certificate `NO-2026-GF-229CF4` verifies at [creds.cyberhx.com/verify](https://creds.cyberhx.com/verify); the event ran a 12-hour qualifier and a 12-hour final, with 50 finalist teams selected from 3,500+.
 
