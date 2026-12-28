@@ -51,6 +51,8 @@ Chosen because each one can be checked from the link next to it.
 
 **Memory safety and fuzzing.** ASan/UBSan triage, harness engineering, and upstream reports with reproducers — libpng, s2geometry, libphonenumber's dead OSS-Fuzz harness, OpenTelemetry-Go.
 
+**Supply-chain and registry tooling.** Merged fixes in [google/go-github](https://github.com/google/go-github/pull/4556) and [OpenTelemetry-Go](https://github.com/open-telemetry/opentelemetry-go/pull/9230) ([#9232](https://github.com/open-telemetry/opentelemetry-go/pull/9232)); open PRs in [ORAS](https://github.com/oras-project/oras/pull/2796) and [oras-go](https://github.com/oras-project/oras-go/pulls?q=is%3Apr+author%3Asushant-me) covering credential validation, config merging, store locking, progress shutdown and mount error attribution — with regression tests for each fix.
+
 **Full-stack and offline-first builds.** Next.js/TypeScript and Flutter products for infrastructure that is not reliable: two years as an AI engineer at Atmos SoftTech (Mar 2024 – Mar 2026) building production ML, agent pipelines and offline inference. [meshdoc](https://github.com/sushant-me/meshdoc) is the current one, in Rust.
 
 Background: Computer Engineering student at Nepal Engineering College, Bhaktapur.
