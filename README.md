@@ -79,6 +79,7 @@ Six tools on one page, with install lines and Action snippets: [sushant-me.githu
 - **Two abstracts** in the [AICSE 2026 abstract book](https://eemc.edu.np/public/aicse/abstract.pdf) (printed pp. 32–33): Google's Open Knowledge Format for multi-agent threat intelligence, and Wi-Fi sensing attack vectors.
 - **ORCID** [0009-0008-7732-3269](https://orcid.org/0009-0008-7732-3269) · all nine papers on [sushantpoudel2028.com.np/publications](https://sushantpoudel2028.com.np/publications)
 - **Writing, if you want the method rather than the claim:**
+  - [An exit code is a promise](https://sushantpoudel2028.com.np/writing/an-exit-code-is-a-promise)
   - [stdout is for data, stderr is for progress](https://sushantpoudel2028.com.np/writing/stdout-is-for-data-stderr-is-for-progress)
   - [Four ORAS backports, and the v2 difference a reviewer caught](https://sushantpoudel2028.com.np/writing/four-oras-backports-and-the-v2-difference-a-reviewer-caught)
   - [Ten ORAS pull requests in one day, and the two still open](https://sushantpoudel2028.com.np/writing/ten-oras-pull-requests-in-one-day)
