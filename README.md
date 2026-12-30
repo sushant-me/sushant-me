@@ -81,6 +81,7 @@ Six tools on one page, with install lines and Action snippets: [sushant-me.githu
 - **Two abstracts** in the [AICSE 2026 abstract book](https://eemc.edu.np/public/aicse/abstract.pdf) (printed pp. 32–33): Google's Open Knowledge Format for multi-agent threat intelligence, and Wi-Fi sensing attack vectors.
 - **ORCID** [0009-0008-7732-3269](https://orcid.org/0009-0008-7732-3269) · all nine papers on [sushantpoudel2028.com.np/publications](https://sushantpoudel2028.com.np/publications)
 - **Writing, if you want the method rather than the claim:**
+  - [The backslash that crashed HCL v1's parser](https://sushantpoudel2028.com.np/writing/the-backslash-that-crashed-hcl-v1-parser)
   - [The dot that turned a Vault route into a static file](https://sushantpoudel2028.com.np/writing/the-dot-that-turned-a-vault-route-into-a-file)
   - [The DNS lookup that outlived the request timeout](https://sushantpoudel2028.com.np/writing/the-dns-lookup-that-outlived-the-request-timeout)
   - [An exit code is a promise](https://sushantpoudel2028.com.np/writing/an-exit-code-is-a-promise)
